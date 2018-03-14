@@ -6,3 +6,6 @@
 
 ## Regression
 * [Aarshay Jain, "A Complete Tutorial on Ridge and Lasso Regression in Python"](https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/)
+
+## Self driving car
+* [Max Deutsch, "How to build a self-driving car in one month"](https://medium.com/the-mission/how-to-build-a-self-driving-car-in-one-month-d52df48f5b07)
