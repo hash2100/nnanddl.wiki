@@ -10,3 +10,4 @@
 ## Self driving car
 * [Max Deutsch, "How to build a self-driving car in one month"](https://medium.com/the-mission/how-to-build-a-self-driving-car-in-one-month-d52df48f5b07)
 * [Self driving car on GitHub](https://github.com/RyanZotti/Self-Driving-Car)
+* [MIT Resources](https://selfdrivingcars.mit.edu/resources/)
