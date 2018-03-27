@@ -12,6 +12,9 @@
 ## Regression
 * [Aarshay Jain, "A Complete Tutorial on Ridge and Lasso Regression in Python"](https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/)
 
+## Kernels
+* [Gaussian kernels](https://shapeofdata.wordpress.com/2013/07/23/gaussian-kernels/)
+
 ## Self driving car
 * [Max Deutsch, "How to build a self-driving car in one month"](https://medium.com/the-mission/how-to-build-a-self-driving-car-in-one-month-d52df48f5b07)
 * [Self driving car on GitHub](https://github.com/RyanZotti/Self-Driving-Car)
