@@ -1,9 +1,10 @@
 # Links
 
 
-## Setting up Python, Jupyter Notebook and related
+## Python, Jupyter Notebook, TensorFlow and related
 * [How to install Python 2.7 as an additional kernel next to the default Python 3.X one](https://github.com/jupyter/jupyter/issues/71)
 * [IPython Cookbook](http://ipython-books.github.io), see 4.5 for numpy intricacies
+* [TensorFlow Cookbook](https://github.com/nfmcclure/tensorflow_cookbook)
 
 ## Books
 * [T. Hastie, R. Tibshirani, J. Friedman, "Elements of Statistical Learning"](https://github.com/hash2100/nnanddl/blob/master/ESLII_print12.pdf)
