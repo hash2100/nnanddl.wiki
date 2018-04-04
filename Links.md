@@ -17,7 +17,15 @@
 ## Kernels
 * [Gaussian kernels](https://shapeofdata.wordpress.com/2013/07/23/gaussian-kernels/)
 
-## [ICA on Wiskott's page, UniBochum](https://www.ini.rub.de/PEOPLE/wiskott/Teaching/Material/)
+## Independent Component Analysis
+* [ICA on Wiskott's page, UniBochum](https://www.ini.rub.de/PEOPLE/wiskott/Teaching/Material/)
+* [ICA 2D example, Wiskott](http://pydeep.readthedocs.io/en/latest/tutorials/ICA_2D_example.html#ICA_2D_example)
+* [Sejnowski, "ICA mixture models for image processing"](https://pdfs.semanticscholar.org/a44f/16f2e5969bce43f599b56c10b3248d65c8a2.pdf)
+* [CLASSIFICATION AND CHANGE DETECTION OF MULTISPECTRAL IMAGES](http://www.isprs.org/proceedings/XXXVII/congress/7_pdf/5_WG-VII-5/22.pdf)
+* [ICA lecture notes](http://labs.seas.wustl.edu/bme/raman/Lectures/Lecture14_ICA.pdf)
+* [Hyvarinen, "ICA: Algorithms and Applications"](https://www.cs.helsinki.fi/u/ahyvarin/papers/NN00new.pdf)
+* [Facial Image Compression and Reconstruction with ICA, Python code](https://shankarmsy.github.io/posts/pca-sklearn.html)
+
 
 ## Self driving car
 * [Max Deutsch, "How to build a self-driving car in one month"](https://medium.com/the-mission/how-to-build-a-self-driving-car-in-one-month-d52df48f5b07)
