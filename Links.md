@@ -17,6 +17,8 @@
 ## Kernels
 * [Gaussian kernels](https://shapeofdata.wordpress.com/2013/07/23/gaussian-kernels/)
 
+## [ICA on Wiskott's page, UniBochum](https://www.ini.rub.de/PEOPLE/wiskott/Teaching/Material/)
+
 ## Self driving car
 * [Max Deutsch, "How to build a self-driving car in one month"](https://medium.com/the-mission/how-to-build-a-self-driving-car-in-one-month-d52df48f5b07)
 * [Self driving car on GitHub](https://github.com/RyanZotti/Self-Driving-Car)
