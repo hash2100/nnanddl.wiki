@@ -12,7 +12,8 @@
 
 ## Regression
 * [Aarshay Jain, "A Complete Tutorial on Ridge and Lasso Regression in Python"](https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/)
-* [Regression at PSU](https://onlinecourses.science.psu.edu/stat501/)
+* [Regression, STAT-501 at PSU](https://onlinecourses.science.psu.edu/stat501/)
+* [Analysis of Discrete Data - Log likelihood, STAT-504 at PSU](https://onlinecourses.science.psu.edu/stat504/node/27)
 
 ## Kernels
 * [Gaussian kernels](https://shapeofdata.wordpress.com/2013/07/23/gaussian-kernels/)
