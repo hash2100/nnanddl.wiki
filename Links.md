@@ -17,6 +17,7 @@
 
 ## Kernels
 * [Gaussian kernels](https://shapeofdata.wordpress.com/2013/07/23/gaussian-kernels/)
+* [Representer Functions - Stanford CS229](http://cs229.stanford.edu/notes/cs229-notes-all/representer-function.pdf)
 
 ## Independent Component Analysis
 * [ICA on Wiskott's page, UniBochum](https://www.ini.rub.de/PEOPLE/wiskott/Teaching/Material/)
@@ -26,6 +27,7 @@
 * [ICA lecture notes](http://labs.seas.wustl.edu/bme/raman/Lectures/Lecture14_ICA.pdf)
 * [Hyvarinen, "ICA: Algorithms and Applications"](https://www.cs.helsinki.fi/u/ahyvarin/papers/NN00new.pdf)
 * [Facial Image Compression and Reconstruction with ICA, Python code](https://shankarmsy.github.io/posts/pca-sklearn.html)
+* [ICA Intro](https://danieltakeshi.github.io/2015/01/03/independent-component-analysis-a-gentle-introduction/)
 
 
 ## Self driving car
