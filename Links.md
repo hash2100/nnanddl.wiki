@@ -28,6 +28,7 @@
 * [Hyvarinen, "ICA: Algorithms and Applications"](https://www.cs.helsinki.fi/u/ahyvarin/papers/NN00new.pdf)
 * [Facial Image Compression and Reconstruction with ICA, Python code](https://shankarmsy.github.io/posts/pca-sklearn.html)
 * [ICA Intro](https://danieltakeshi.github.io/2015/01/03/independent-component-analysis-a-gentle-introduction/)
+* [Implementation of ICA for BSS (Matlab)](https://github.com/vsubhashini/ica)
 
 
 ## Self driving car
