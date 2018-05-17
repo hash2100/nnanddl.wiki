@@ -6,6 +6,7 @@
 * [IPython Cookbook](http://ipython-books.github.io), see 4.5 for numpy intricacies
 * [TensorFlow Cookbook](https://github.com/nfmcclure/tensorflow_cookbook)
 * [TensorFlow Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials)
+* [Various topics notes](https://github.com/jdwittenauer/ipython-notebooks)
 
 ## Books
 * [T. Hastie, R. Tibshirani, J. Friedman, "Elements of Statistical Learning"](https://github.com/hash2100/nnanddl/blob/master/ESLII_print12.pdf)
